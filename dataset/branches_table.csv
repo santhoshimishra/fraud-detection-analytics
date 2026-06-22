@@ -1,0 +1,21 @@
+﻿branch_id,branch_name,city,state,manager_name
+BR001,Hyderabad Branch 1,Hyderabad,Telangana,Aditya Singh
+BR002,Bengaluru Branch 2,Bengaluru,Karnataka,Vikram Iyer
+BR003,Mumbai Branch 3,Mumbai,Maharashtra,Karthik Nair
+BR004,Delhi Branch 4,Delhi,Delhi,Aditya Patel
+BR005,Chennai Branch 5,Chennai,Tamil Nadu,Karthik Sharma
+BR006,Pune Branch 6,Pune,Maharashtra,Rahul Iyer
+BR007,Kolkata Branch 7,Kolkata,West Bengal,Sai Sharma
+BR008,Ahmedabad Branch 8,Ahmedabad,Gujarat,Rahul Iyer
+BR009,Visakhapatnam Branch 9,Visakhapatnam,Andhra Pradesh,Siddharth Iyer
+BR010,Lucknow Branch 10,Lucknow,Uttar Pradesh,Karthik Sharma
+BR011,Hyderabad Branch 11,Hyderabad,Telangana,Vikram Yadav
+BR012,Bengaluru Branch 12,Bengaluru,Karnataka,Siddharth Nair
+BR013,Mumbai Branch 13,Mumbai,Maharashtra,Siddharth Iyer
+BR014,Delhi Branch 14,Delhi,Delhi,Harsha Patel
+BR015,Chennai Branch 15,Chennai,Tamil Nadu,Aarav Gupta
+BR016,Pune Branch 16,Pune,Maharashtra,Aarav Gupta
+BR017,Kolkata Branch 17,Kolkata,West Bengal,Sai Nair
+BR018,Ahmedabad Branch 18,Ahmedabad,Gujarat,Vikram Patel
+BR019,Visakhapatnam Branch 19,Visakhapatnam,Andhra Pradesh,Karthik Patel
+BR020,Lucknow Branch 20,Lucknow,Uttar Pradesh,Karthik Nair

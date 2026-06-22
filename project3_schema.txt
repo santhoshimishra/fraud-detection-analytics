@@ -1,0 +1,85 @@
+SCHEMA: Banking_Analytics_Dataset
+
+TABLE Customers (
+    customer_id STRING PRIMARY KEY,      -- CUS10001 to CUS10500
+    customer_name STRING,
+    gender STRING,
+    age INTEGER,
+    city STRING,
+    occupation STRING,
+    annual_income DECIMAL(12,2),
+    customer_since DATE
+)
+
+TABLE Accounts (
+    account_id STRING PRIMARY KEY,       -- ACC10001 to ACC10700
+    customer_id STRING,
+    account_type STRING,
+    account_open_date DATE,
+    account_status STRING,
+    branch_id STRING,
+    balance DECIMAL(15,2),
+
+    FOREIGN KEY (customer_id) REFERENCES Customers(customer_id),
+    FOREIGN KEY (branch_id) REFERENCES Branches(branch_id)
+)
+
+TABLE Branches (
+    branch_id STRING PRIMARY KEY,        -- BR001 to BR020
+    branch_name STRING,
+    city STRING,
+    state STRING,
+    manager_name STRING
+)
+
+TABLE Date_Table (
+    date DATE PRIMARY KEY,
+    day INTEGER,
+    month INTEGER,
+    month_name STRING,
+    quarter INTEGER,
+    year INTEGER,
+    week_no INTEGER,
+    weekday STRING,
+    is_weekend BOOLEAN
+)
+
+TABLE Transactions (
+    transaction_id STRING PRIMARY KEY,   -- TXN202500001 to TXN202505000
+    account_id STRING,
+    customer_id STRING,
+    branch_id STRING,
+    transaction_date DATE,
+    transaction_type STRING,
+    transaction_amount DECIMAL(15,2),
+    payment_channel STRING,
+    merchant_category STRING,
+    transaction_status STRING,
+    is_fraud INTEGER,
+
+    FOREIGN KEY (account_id) REFERENCES Accounts(account_id),
+    FOREIGN KEY (customer_id) REFERENCES Customers(customer_id),
+    FOREIGN KEY (branch_id) REFERENCES Branches(branch_id),
+    FOREIGN KEY (transaction_date) REFERENCES Date_Table(date)
+)
+
+ROW_COUNTS:
+    Customers      = 500
+    Accounts       = 700
+    Branches       = 20
+    Date_Table     = 365
+    Transactions   = 5000
+
+RELATIONSHIPS:
+    Customers.customer_id      1 -> M Accounts.customer_id
+    Customers.customer_id      1 -> M Transactions.customer_id
+    Accounts.account_id        1 -> M Transactions.account_id
+    Branches.branch_id         1 -> M Accounts.branch_id
+    Branches.branch_id         1 -> M Transactions.branch_id
+    Date_Table.date            1 -> M Transactions.transaction_date
+
+ID_PATTERNS:
+    customer_id     = CUS10001 ... CUS10500
+    account_id      = ACC10001 ... ACC10700
+    branch_id       = BR001 ... BR020
+    transaction_id  = TXN202500001 ... TXN202505000
