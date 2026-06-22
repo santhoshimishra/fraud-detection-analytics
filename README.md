@@ -395,6 +395,6 @@ By integrating PostgreSQL, SQL, Power BI, and DAX, the project enables stakehold
 
 Aspiring Data Analyst | SQL | PostgreSQL | Power BI | Excel
 
-🔗 GitHub: [Santhoshi Mishra](https://github.com/yourusername)
+🔗 GitHub: [Santhoshi Mishra](https://github.com/santhoshimishra)
 
-🔗 LinkedIn: [Santhoshi Mishra](https://www.linkedin.com/in/yourprofile)
+🔗 LinkedIn: [Santhoshi Mishra](https://www.linkedin.com/in/santhoshimishra)
